@@ -351,11 +351,7 @@ const PRESETS = {
   "works-hist": { method: "GET", url: API + "/works/history?limit=10", body: "" },
   "calc-ind": {
     method: "POST", url: API + "/works/calc-individual",
-    body: JSON.stringify({
-      principal: 100000,
-      annual_rate: 12,
-      term_months: 12
-    }, null, 2)
+    body: JSON.stringify([1, 2, 3, 4, 5, -7, 8])
   },
   "works-hist-ind": {
     method: "GET", url: API + "/works/history-individual?limit=10", body: ""
